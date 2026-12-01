@@ -1,0 +1,118 @@
+{
+  "0_unapproved": {
+    "error": "게이트는 통과했지만 승인(approved=True)이 없어 참조를 바꾸지 않습니다.",
+    "current": null,
+    "current_sha256": null,
+    "previous": null,
+    "previous_sha256": null
+  },
+  "1_first_release": {
+    "changed": true,
+    "current": {
+      "release_id": "rehearsal-70fdb900ace2-185ffd90",
+      "purpose": "rehearsal",
+      "candidate_model": "classroom-candidate-v1",
+      "candidate_sha256": "70fdb900ace24c2087e5cce292812f919ec419fddacb22aab5f807f4693e626a",
+      "baseline_sha256": "f2d99d7faeebb20da9ee074ee226de4a0cc2ed0f15c50e8be4a3973d197c677e",
+      "rules_sha256": "185ffd90ec02e1d34532e688f7b4cfb75eb4f67a2cf9cf063591fb6e9944e1c8",
+      "source_mode": "classroom-fixture",
+      "created_at": 1796092122.539945
+    },
+    "current_sha256": "f39c18e0453be037ff2e62060b30ba4ac8ff2ef49dcdd584e70ba77d94fca501",
+    "previous": null,
+    "previous_sha256": null
+  },
+  "2_next_release": {
+    "changed": true,
+    "current": {
+      "release_id": "rehearsal-856d7617cdf7-185ffd90",
+      "purpose": "rehearsal",
+      "candidate_model": "classroom-candidate-v2",
+      "candidate_sha256": "856d7617cdf7a977baada7584b9359504a85f5e58502051e43a6ae9e122e0713",
+      "baseline_sha256": "f2d99d7faeebb20da9ee074ee226de4a0cc2ed0f15c50e8be4a3973d197c677e",
+      "rules_sha256": "185ffd90ec02e1d34532e688f7b4cfb75eb4f67a2cf9cf063591fb6e9944e1c8",
+      "source_mode": "classroom-fixture",
+      "created_at": 1796092122.541565
+    },
+    "current_sha256": "796e5c33ed40c89efcd588b0ce4b884f40143bbfe1727360a621ce747421be0f",
+    "previous": {
+      "release_id": "rehearsal-70fdb900ace2-185ffd90",
+      "purpose": "rehearsal",
+      "candidate_model": "classroom-candidate-v1",
+      "candidate_sha256": "70fdb900ace24c2087e5cce292812f919ec419fddacb22aab5f807f4693e626a",
+      "baseline_sha256": "f2d99d7faeebb20da9ee074ee226de4a0cc2ed0f15c50e8be4a3973d197c677e",
+      "rules_sha256": "185ffd90ec02e1d34532e688f7b4cfb75eb4f67a2cf9cf063591fb6e9944e1c8",
+      "source_mode": "classroom-fixture",
+      "created_at": 1796092122.539945
+    },
+    "previous_sha256": "f39c18e0453be037ff2e62060b30ba4ac8ff2ef49dcdd584e70ba77d94fca501"
+  },
+  "3_failed_candidates": {
+    "reasons": {
+      "same_total_flip": [
+        "맞음→틀림 1개 ['Q1'], 허용 0 (틀림→맞음 ['Q7']가 있어 총수는 같을 수 있음)"
+      ],
+      "missing_weight": [
+        "후보 가중치 크기 누락·비정상: None"
+      ],
+      "different_questions": [
+        "비교 불가: 조건 다름 question_hash: 원본='synthetic-eight-v1', 후보='different-input'"
+      ],
+      "slow": [
+        "SLO(ttft≤2.0s, gap≤0.1s, 실패 0)를 만족하는 운용 조건 없음: ['동시 1: 실패 0, ttft_p99 3.0s, chunk_gap_p99 0.04s']"
+      ]
+    },
+    "current_unchanged": true,
+    "current": {
+      "release_id": "rehearsal-856d7617cdf7-185ffd90",
+      "purpose": "rehearsal",
+      "candidate_model": "classroom-candidate-v2",
+      "candidate_sha256": "856d7617cdf7a977baada7584b9359504a85f5e58502051e43a6ae9e122e0713",
+      "baseline_sha256": "f2d99d7faeebb20da9ee074ee226de4a0cc2ed0f15c50e8be4a3973d197c677e",
+      "rules_sha256": "185ffd90ec02e1d34532e688f7b4cfb75eb4f67a2cf9cf063591fb6e9944e1c8",
+      "source_mode": "classroom-fixture",
+      "created_at": 1796092122.541565
+    },
+    "current_sha256": "796e5c33ed40c89efcd588b0ce4b884f40143bbfe1727360a621ce747421be0f",
+    "previous": {
+      "release_id": "rehearsal-70fdb900ace2-185ffd90",
+      "purpose": "rehearsal",
+      "candidate_model": "classroom-candidate-v1",
+      "candidate_sha256": "70fdb900ace24c2087e5cce292812f919ec419fddacb22aab5f807f4693e626a",
+      "baseline_sha256": "f2d99d7faeebb20da9ee074ee226de4a0cc2ed0f15c50e8be4a3973d197c677e",
+      "rules_sha256": "185ffd90ec02e1d34532e688f7b4cfb75eb4f67a2cf9cf063591fb6e9944e1c8",
+      "source_mode": "classroom-fixture",
+      "created_at": 1796092122.539945
+    },
+    "previous_sha256": "f39c18e0453be037ff2e62060b30ba4ac8ff2ef49dcdd584e70ba77d94fca501"
+  },
+  "4_duplicate": {
+    "changed": false,
+    "state_unchanged": true
+  },
+  "5_rollback": {
+    "restored_equals_first": true,
+    "current": {
+      "release_id": "rehearsal-70fdb900ace2-185ffd90",
+      "purpose": "rehearsal",
+      "candidate_model": "classroom-candidate-v1",
+      "candidate_sha256": "70fdb900ace24c2087e5cce292812f919ec419fddacb22aab5f807f4693e626a",
+      "baseline_sha256": "f2d99d7faeebb20da9ee074ee226de4a0cc2ed0f15c50e8be4a3973d197c677e",
+      "rules_sha256": "185ffd90ec02e1d34532e688f7b4cfb75eb4f67a2cf9cf063591fb6e9944e1c8",
+      "source_mode": "classroom-fixture",
+      "created_at": 1796092122.539945
+    },
+    "current_sha256": "f39c18e0453be037ff2e62060b30ba4ac8ff2ef49dcdd584e70ba77d94fca501",
+    "previous": {
+      "release_id": "rehearsal-70fdb900ace2-185ffd90",
+      "purpose": "rehearsal",
+      "candidate_model": "classroom-candidate-v1",
+      "candidate_sha256": "70fdb900ace24c2087e5cce292812f919ec419fddacb22aab5f807f4693e626a",
+      "baseline_sha256": "f2d99d7faeebb20da9ee074ee226de4a0cc2ed0f15c50e8be4a3973d197c677e",
+      "rules_sha256": "185ffd90ec02e1d34532e688f7b4cfb75eb4f67a2cf9cf063591fb6e9944e1c8",
+      "source_mode": "classroom-fixture",
+      "created_at": 1796092122.539945
+    },
+    "previous_sha256": "f39c18e0453be037ff2e62060b30ba4ac8ff2ef49dcdd584e70ba77d94fca501"
+  }
+}

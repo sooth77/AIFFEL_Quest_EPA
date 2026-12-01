@@ -1,0 +1,47 @@
+{
+  "original": {
+    "ok": false,
+    "reasons": [
+      "맞음→틀림 1개 ['Q1'], 허용 0 (틀림→맞음 ['Q7']가 있어 총수는 같을 수 있음)"
+    ],
+    "detail": {
+      "correct": [
+        6,
+        6
+      ],
+      "flips": [
+        "Q1"
+      ],
+      "fixes": [
+        "Q7"
+      ],
+      "usable_levels": [
+        1
+      ]
+    }
+  },
+  "alternate": {
+    "ok": true,
+    "reasons": [],
+    "detail": {
+      "correct": [
+        6,
+        6
+      ],
+      "flips": [
+        "Q1"
+      ],
+      "fixes": [
+        "Q7"
+      ],
+      "usable_levels": [
+        1
+      ]
+    }
+  },
+  "same_input_sha256": "129d73211319a4e509178f91024e423be5e20cbda6e4df2a8dda05dd8d5c3fad",
+  "rules": {
+    "original_max_flips": 0,
+    "alternate_max_flips": 1
+  }
+}

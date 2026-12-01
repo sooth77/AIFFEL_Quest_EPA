@@ -1,0 +1,20 @@
+name: model-release
+'on':
+- workflow_dispatch
+permissions:
+  contents: read
+defaults:
+  run:
+    working-directory: work_d71
+jobs:
+  verify:
+    runs-on:
+    - self-hosted
+    - linux
+    - cpu
+    steps:
+    - uses: actions/checkout@v7
+    - name: Regression
+      run: python -m pytest -q -p no:cacheprovider test_contracts.py test_my_boundary.py
+    - name: Evaluate saved artifacts
+      run: python release_cli.py --pair cases/pass/pair.json --rules rules.json --check-only
